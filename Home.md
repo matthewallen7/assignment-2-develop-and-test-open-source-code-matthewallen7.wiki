@@ -18,10 +18,10 @@ The information will load automatically. you can add new cars buy increasing the
 The car service property indicates if the car needs to be serviced. The user will be able to know this because of the text box field "Needs service?". If the car needs a service the user will not be able to rent the car. If a car has been rented out and the user inputs the total km that they have driven and the km is over the service limit, the car will need a service.
 
 ## Checking In
-Checking in will allow the user to input the km that they have done and it will give them a price depending on how much distance they have done. 
+The car will only be allowed to check out if the car is serviced and is available.
 
 ## Checking Out
-The car will only be allowed to check out if the car is serviced and is available.
+Checking out will allow the user to input the km that they have done and it will give them a price depending on how much distance they have done. 
 ***
 
 Any Errors please feel free to report an issue :)
